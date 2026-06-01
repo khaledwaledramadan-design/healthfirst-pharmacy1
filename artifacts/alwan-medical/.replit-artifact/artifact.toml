@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "ركن الصحة - ألوان للمستلزمات الطبية"
+version = "1.0.0"
+id = "artifacts/alwan-medical"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21025
+
+[services.development]
+run = "pnpm --filter @workspace/alwan-medical run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/alwan-medical", "run", "build" ]
+publicDir = "artifacts/alwan-medical/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21025"
+BASE_PATH = "/"

@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "TQDI3Y2_6UZI76njqlhHS"
+uri = "file://artifacts/alwan-medical/public/images/glucose-meter.png"
+type = "image"
+title = "Glucose Meter"
+
+[[generated]]
+id = "bOnfvLerXuBV42UmKnL9C"
+uri = "file://artifacts/alwan-medical/public/images/blood-pressure.png"
+type = "image"
+title = "Blood Pressure Monitor"
+
+[[generated]]
+id = "iYtD_B6eqH7SX8BRLxtQU"
+uri = "file://artifacts/alwan-medical/public/images/nebulizer.png"
+type = "image"
+title = "Nebulizer Machine"
+
+[[generated]]
+id = "E53oNwTuM1qsstFBrFMHc"
+uri = "file://artifacts/alwan-medical/public/images/diapers.png"
+type = "image"
+title = "Adult Diapers"
